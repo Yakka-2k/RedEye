@@ -1,0 +1,10 @@
+{
+    "name": "RedEye",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/Yakka-2k/RedEye",
+    "description": "Highlights nearby entities and hazards with a hotkey toggle.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "Rune580-LethalCompany_InputUtils-0.7.13"
+    ]
+}
